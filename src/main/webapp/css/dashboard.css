@@ -1,0 +1,172 @@
+/* ----------------- Body & Container ----------------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1d976c, #93f9b9);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dashboard container */
+.dashboard-container {
+    background: #ffffff;
+    width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    margin: 50px auto;
+}
+
+.dashboard-container h1 {
+    margin: 0;
+    color: #1d976c;
+    font-size: 28px;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 16px;
+    color: #666;
+}
+
+/* ----------------- Menu / Buttons ----------------- */
+.menu {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    background-color: #1d976c;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 70%;
+    text-align: center;
+}
+
+.menu a:hover {
+    background-color: #148f63;
+    transform: scale(1.05);
+}
+
+/* Logout button */
+a.logout {
+    background-color: #d9534f;
+}
+
+a.logout:hover {
+    background-color: #c9302c;
+    transform: scale(1.05);
+}
+
+/* ----------------- Back button ----------------- */
+a.back {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #d9534f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+a.back:hover {
+    background-color: #c9302c;
+}
+
+/* ----------------- Form Styling ----------------- */
+form {
+    margin-top: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #1d976c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #148f63;
+}
+
+/* ----------------- Table Styling ----------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1d976c;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ----------------- Responsive for smaller screens ----------------- */
+@media (max-width: 500px) {
+    .dashboard-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .menu a {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 0;
+    }
+
+    input[type="submit"] {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+}
